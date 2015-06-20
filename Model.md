@@ -3,7 +3,6 @@
 
 This module handles the application states of the pygame framework. Functionality includes loading/playing/pausing controllers and permanent controllers. Only a single controller can run at a time, but multiple permanent controllers can be running at the same time in the background. The purpose of having only one controller at a time forces smoother handling of switching between screens.
 * Model
-* NoSuchControllerException
 
 #### Model
 ```*(event_manager) -> Model*```  
