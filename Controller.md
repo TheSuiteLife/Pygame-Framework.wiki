@@ -56,10 +56,6 @@ There are nine separate sets to hold mouse functions. Left down, left up, middle
 | ```notify```          | Description  |
 
 
-
-
-
-
 Paragraph description of this class.
 
 There are eight separate sets to hold mouse functions. Left down, left up, middle down, middle up, right down, right up, scroll down, and scroll up. These sets only contain functions. 
