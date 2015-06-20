@@ -9,7 +9,7 @@ Paragraph description about what this module does
 * Class 2
 
 #### Class 1
-```*(parameter1, parameter2) -> Class 1*```  
+*```(parameter1, parameter2) -> Class 1```*  
 
 | Function    | Description  |
 | :---------- | :----------- |
