@@ -21,46 +21,47 @@ This module handles the application states of the pygame framework. Functionalit
 | ```notify```                   | event handler |
 
 **add_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller to the ```controllers``` dictionary*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_controller(name, controller) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
 
 **remove_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*removes a controller from the ```controllers``` dictionary*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*remove_controller(name, controller) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
 
 **add_perm_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller to the ```perm_controllers``` dictionary*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_perm_controller(name, controller) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
 
 **remove_perm_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*removes a controller from the ```perm_controllers``` dictionary*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*remove_perm_controller(name, controller) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
 
 **pause_current_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses the current controller*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_current_controller(None) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+Invokes the current controller's ```pause``` method.
 
 **pause_perm_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses a specified permanent controller*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_perm_controller(name) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+Attempts to invoke the specified permanent controller's ```pause``` method.
 
 **pause_all**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses all currently running controllers*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_all(None) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+Invokes all currently running controllers' ```pause``` method. 
 
 **load**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*loads a controller*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*load(name, controller=None, delete_current=False) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+If a controller is not specified, it will attempt to find the controller in the ```controllers``` dictionary and invoke that controller's ```run``` method. Similarly, if a controller is passed in, it will add the controller to the dictionary and run it.  Loading a controller will cause the current controller to pause. The optional ```delete_current``` parameter decides whether the current controller should be deleted (removed from the ```controllers``` dictionary).
+
+**load_perm**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*loads a permanent controller*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*load_perm(name, controller=None) -> None*  
+If a controller is not specified, it will attempt to find the controller in the ```controllers``` dictionary and invoke that controller's ```run``` method. Similarly, if a controller is passed in, it will add the controller to the dictionary and run it.  
 
 **notify**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*event handler*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*notify(event) -> None*  
-Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+This handles events, namely the ```QuitEvent```. It will cause all controllers and permanent controllers to run their ```remove``` methods. 
