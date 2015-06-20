@@ -3,4 +3,4 @@
 
 [Documentation](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Documentation)
 - Infrastructure
-  - [Controller](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Controller)
+  - [Controller](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Infrastructure_Controller)
