@@ -32,29 +32,28 @@ There are nine separate sets to hold mouse functions. Left down, left up, middle
 | ```rem_key_down```    | removes a key down function  |
 | ```add_key_up```      | adds a key up function       |  
 | ```rem_key_up```      | removes a key up function    |
-| ```add_mouse_move```  | Description  |
-| ```rem_mouse_move```  | Description  |
-| ```add_ml_down```     | Description  |
-| ```rem_ml_down```     | Description  |
-| ```add_mm_down```     | Description  |
-| ```rem_mm_down```     | Description  |
-| ```add_mr_down```     | Description  |
-| ```rem_mr_down```     | Description  |
-| ```add_ml_up```       | Description  |
-| ```rem_ml_up```       | Description  |
-| ```add_mm_down```     | Description  |
-| ```rem_mm_down```     | Description  |
-| ```add_mr_down```     | Description  |
-| ```rem_mr_down```     | Description  |
-| ```add_scroll_up```   | Description  |
-| ```rem_scroll_up```   | Description  |
-| ```add_scroll_down``` | Description  |
-| ```rem_scroll_down``` | Description  |
-| ```add_quit_event```  | Description  |
-| ```rem_quit_event```  | Description  |
-| ```quit```            | Description  |
-| ```notify```          | Description  |
-
+| ```add_mouse_move```  | adds a function for when the mouse moves  |
+| ```rem_mouse_move```  | removes a function for when the mouse moves  |
+| ```add_ml_down```     | adds a function for when the mouse left clicks down  |
+| ```rem_ml_down```     | removes a function for when the mouse left clicks down  |
+| ```add_mm_down```     | adds a function for when the mouse middle clicks down  |
+| ```rem_mm_down```     | removes a function for when the mouse middle clicks down  |
+| ```add_mr_down```     | adds a function for when the mouse right clicks down  |
+| ```rem_mr_down```     | removes a function for when the mouse right clicks down  |
+| ```add_ml_up```       | adds a function for when the mouse left clicks up  |
+| ```rem_ml_up```       | removes a function for when the mouse left clicks up  |
+| ```add_mm_up```       | adds a function for when the mouse middle clicks up  |
+| ```rem_mm_up```       | removes a function for when the mouse middle clicks up  |
+| ```add_mr_up```       | adds a function for when the mouse right clicks up  |
+| ```rem_mr_up```       | removes a function for when the mouse right clicks up  |
+| ```add_scroll_up```   | adds a function for when the scroll wheel goes up  |
+| ```rem_scroll_up```   | removes a function for when the scroll wheel goes up  |
+| ```add_scroll_down``` | adds a function for when the scroll wheel goes down  |
+| ```rem_scroll_down``` | removes a function for when the scroll wheel goes down  |
+| ```add_quit_event```  | adds a function for when pygame quits  |
+| ```rem_quit_event```  | removes a function for when pygame quits  |
+| ```quit```            | cleaning up pygame  |
+| ```notify```          | event processor  |
 
 Paragraph description of this class.
 
