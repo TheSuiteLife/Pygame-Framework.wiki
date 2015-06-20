@@ -2,7 +2,7 @@
 Every module will have its own wiki page that will cover its classes and functionality. The top of each page will list the classes. For each individual class, there will be a table of functions with a brief description next to it. A more detailed description of each function will be placed after the table. An example of such a doc is as follows:
 
 ### File Name Here
-Brief description about what this module does
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Brief description about what this module does*
 
 Paragraph description about what this module does
 * Class 1
