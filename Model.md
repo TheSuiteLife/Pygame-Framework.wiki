@@ -23,10 +23,45 @@ This module handles the application states of the pygame framework. Functionalit
 
 **add_controller**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*function(name, controller) -> None*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_controller(name, controller) -> None*  
 Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
 
 **remove_controller**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*function(name, controller) -> None*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*remove_controller(name, controller) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**add_perm_controller**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_perm_controller(name, controller) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**remove_perm_controller**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*remove_perm_controller(name, controller) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**pause_current_controller**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_current_controller(None) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**pause_perm_controller**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_perm_controller(name) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**pause_all**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_all(None) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**load**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*brief description of function*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*load(name, controller=None, delete_current=False) -> None*  
+Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
+
+**notify**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*event handler*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*notify(event) -> None*  
 Paragraph description of what this function does. What do the parameters alter. Anything tricky to watch out for. Recommended usages if any. 
