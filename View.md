@@ -44,11 +44,6 @@ When calling this method, make sure to resize everything else. This could be don
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*render(tick_time) -> None*  
 Lower weight functions get rendered first while higher weighted functions get rendered last. Typically, backgrounds will have a weight of 0, normal gameplay will have a weight of 10, and final screen effects will have a weight of 20. The time since the last frame will be passed in to every function.
 
-**pause_all**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses all currently running controllers*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_all(None) -> None*  
-Invokes all currently running controllers' ```pause``` method. 
-
 **notify**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*event handler*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*notify(event) -> None*  
