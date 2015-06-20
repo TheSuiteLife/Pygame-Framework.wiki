@@ -5,4 +5,4 @@
 [Documentation](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Documentation)
 - [Infrastructure](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Infrastructure-Package)
   - [Controller](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Controller)
-  - [Infrastructure](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Infrastructure
+  - [Infrastructure](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Infrastructure)
