@@ -55,7 +55,7 @@ There are nine separate sets to hold mouse functions. Left down, left up, middle
 | ```quit```            | cleaning up pygame  |
 | ```notify```          | event processor  |
 
-As the main infrastructure controller, this class hopefully prepares some nice upper level functions to use. It contains an instance of the KeyboardController class and the MouseController class. On top of other functions, this class includes a quit_events set that will be used for when pygame wants to quit. Additionally, the main pygame event handler runs through this class's notify method. Pygame event types are checked and proper function sets are called. However, each pygame key can only call on one method and should only have one method linked to it.
+As the main infrastructure controller, this class hopefully prepares some nice upper level functions to use. It contains an instance of the ```KeyboardController``` class and the ```MouseController``` class. On top of other functions, this class includes a quit_events set that will be used for when pygame wants to quit. Additionally, the main pygame event handler runs through this class's notify method. Pygame event types are checked and proper function sets are called. However, each pygame key can only call on one method and should only have one method linked to it.
 
 **add_key_down**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add to the ```keyboard.key_down_actions``` set*  
