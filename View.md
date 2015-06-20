@@ -18,6 +18,7 @@ The View module handles how the screen will be rendered. This is done by having 
 **add_to_render**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a rendering function to the ```render_list``` based off its weight*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_to_render(func, weight) -> None*  
+The functions that are added to the render list must only accept a "tick time" parameter, which is the time since the last frame update.
 
 **remove_from_render**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*removes a rendering function from the ```render_list```  
@@ -40,8 +41,8 @@ When calling this method, make sure to resize everything else. This could be don
 
 **render**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*invokes the rendering functions in ```render_list``` in order*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*render(time) -> None*  
-Lower weight functions get rendered first while higher weighted functions get rendered last. Typically, backgrounds will have a weight of 0, normal gameplay will have a weight of 10, and final screen effects will have a weight of 20.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*render(tick_time) -> None*  
+Lower weight functions get rendered first while higher weighted functions get rendered last. Typically, backgrounds will have a weight of 0, normal gameplay will have a weight of 10, and final screen effects will have a weight of 20. The time since the last frame will be passed in to every function.
 
 **pause_all**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses all currently running controllers*  
@@ -51,4 +52,4 @@ Invokes all currently running controllers' ```pause``` method.
 **notify**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*event handler*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*notify(event) -> None*  
-This handles events, namely the ```QuitEvent```. It will cause all controllers and permanent controllers to run their ```remove``` methods. 
+For every ```TickEvent```, the render function will be called while passing in the time since the last frame. 
