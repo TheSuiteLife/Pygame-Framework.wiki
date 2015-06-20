@@ -14,6 +14,7 @@
   - [Generics](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Generics)
 - [Resources](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Resources-Package)
   - [Audio Manager](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Audio-Manager)
+  - [Errors](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Errors
   - [Events](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Events)
   - [Key Translation](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Key-Translation)
   - [Render Effects](https://github.com/TheSuiteLife/Pygame-Framework/wiki/Render-Effects)
