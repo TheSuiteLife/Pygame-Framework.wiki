@@ -20,41 +20,33 @@ The View module handles how the screen will be rendered. This is done by having 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_to_render(func, weight) -> None*  
 
 **remove_from_render**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*removes a controller from the ```controllers``` dictionary*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*removes a rendering function from the ```render_list```  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*remove_from_render(func, weight) -> None*  
+Note that the weight must match the weight of the function when it was originally added to the render list.
 
 **add_perm_controller**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller to the ```perm_controllers``` dictionary*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_perm_controller(name, controller) -> None*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_perm_controller(func, weight) -> None*  
 
-**remove_perm_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*removes a controller from the ```perm_controllers``` dictionary*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*remove_perm_controller(name, controller) -> None*  
+**print_functions**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*prints all the rendering functions and their weights in order*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*print_functions(None) -> None*  
+Useful for debugging.
 
-**pause_current_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses the current controller*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_current_controller(None) -> None*  
-Invokes the current controller's ```pause``` method.
+**update_resolution**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*resizes the resolution of the window*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*update_resolution(None) -> None*  
+When calling this method, make sure to resize everything else. This could be done by adding a new ```WindowResize``` event.
 
-**pause_perm_controller**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses a specified permanent controller*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_perm_controller(name) -> None*  
-Attempts to invoke the specified permanent controller's ```pause``` method.
+**render**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*invokes the rendering functions in ```render_list``` in order*  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*render(time) -> None*  
+Lower weight functions get rendered first while higher weighted functions get rendered last. Typically, backgrounds will have a weight of 0, normal gameplay will have a weight of 10, and final screen effects will have a weight of 20.
 
 **pause_all**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pauses all currently running controllers*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*pause_all(None) -> None*  
 Invokes all currently running controllers' ```pause``` method. 
-
-**load**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*loads a controller*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*load(name, controller=None, delete_current=False) -> None*  
-If a controller is not specified, it will attempt to find the controller in the ```controllers``` dictionary and invoke that controller's ```run``` method. Similarly, if a controller is passed in, it will add the controller to the dictionary and run it.  Loading a controller will cause the current controller to pause. The optional ```delete_current``` parameter decides whether the current controller should be deleted (removed from the ```controllers``` dictionary).
-
-**load_perm**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*loads a permanent controller*  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*load_perm(name, controller=None) -> None*  
-If a controller is not specified, it will attempt to find the controller in the ```controllers``` dictionary and invoke that controller's ```run``` method. Similarly, if a controller is passed in, it will add the controller to the dictionary and run it.  
 
 **notify**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*event handler*  
