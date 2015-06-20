@@ -15,7 +15,7 @@ This module handles the application states of the pygame framework. Functionalit
 | ```remove_perm_controller```   | removes a permanent controller  |
 | ```pause_current_controller``` | pauses the current controller  |
 | ```pause_perm_controller```    | pauses a permanent controller  |
-| ```pause_all```                | pauses all controllers running  |
+| ```pause_all```                | pauses all currently running controllers  |
 | ```load```                     | load a controller and pause the current one  |
 | ```load_perm```                | loads a permanent controller  |
 | ```notify```                   | event handler |
