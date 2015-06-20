@@ -5,7 +5,7 @@ This module handles the application states of the pygame framework. Functionalit
 * Model
 
 #### Model
-```*(event_manager) -> Model*```  
+*```(event_manager) -> Model```*  
 
 | Function    | Description  |
 | :---------- | :----------- |
