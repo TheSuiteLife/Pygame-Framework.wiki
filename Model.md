@@ -21,7 +21,7 @@ This module handles the application states of the pygame framework. Functionalit
 | ```load_perm```                | loads a permanent controller  |
 | ```notify```                   | event handler |
 
-The ```Model``` class
+The ```Model``` class effectively controls the listeners to the pygame running state. Permanent controllers should be used for singletons that may be influential throughout the whole program, while regular controllers should be added for anything that would be a "short instance." This typically includes menus and gameplay.
 
 **add_controller**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller*  
