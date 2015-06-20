@@ -8,21 +8,21 @@ These controllers holds sets of functions that will be called on when a specific
 * InputController
 
 #### KeyboardController
-```(None) -> KeyboardController  ```
+*```(None) -> KeyboardController  ```*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*holds the different keyboard functions*
 
 This class only holds two sets: one for key-up and the other for key-down. Set elements are tuples that consist of the pygame key and the function to be called on.
 
 #### MouseController
-```(None) -> MouseController  ```
+*```(None) -> MouseController  ```*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*holds the different mouse functions*
 
 There are nine separate sets to hold mouse functions. Left down, left up, middle down, middle up, right down, right up, scroll down, scroll up, and mouse move. The elements of these sets are functions. 
 
 #### InputController
-```(event_manager) -> InputController  ```
+*```(event_manager) -> InputController  ```*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*generalized input handler*
 
