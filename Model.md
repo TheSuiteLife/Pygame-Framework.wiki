@@ -20,6 +20,8 @@ This module handles the application states of the pygame framework. Functionalit
 | ```load_perm```                | loads a permanent controller  |
 | ```notify```                   | event handler |
 
+The ```Model``` class 
+
 **add_controller**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*adds a controller to the ```controllers``` dictionary*  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*add_controller(name, controller) -> None*  
